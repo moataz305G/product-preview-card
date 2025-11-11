@@ -1,0 +1,53 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Black: hsl(212, 21%, 14%);
+  --Grey: hsl(228, 12%, 48%);
+  --Cream: hsl(30, 38%, 92%);
+  --White: hsl(0, 0%, 100%);
+}
+body {
+  font-family: sans-serif;
+  background-color: var(--Cream);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.card {
+  display: flex;
+  max-width: 600px;
+  background-color: var(--White);
+  border-radius: 10px;
+}
+.card-image {
+  background-image: url(images/image-product-desktop.jpg);
+  background-size: cover;
+  background-position: center;
+  width: 50%;
+}
+.card-contant {
+  padding: 2rem;
+  width: 50%;
+}
+
+.card-category {
+  letter-spacing: 5px;
+  color: var(--Grey);
+  font-size: 0.75rem;
+}
+
+.card-title {
+    font-family: serif;
+    margin: 1rem 0;
+    font-size: 1.5rem;
+}
+
+.card-descriptione{
+    color: var(--Grey);
+    line-height: 1.5;
+    font-size: ;
+}
