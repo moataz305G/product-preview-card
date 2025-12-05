@@ -16,41 +16,45 @@
 body {
   font-family: sans-serif;
   background-color: var(--Cream);
-  display: flex;
+  /* display: flex;
   justify-content: center;
-  align-items: center;
-  height: 100vh;
+  align-items: center; */
+  /* height: 100vh; */
 }
 
-.card {
-  display: flex;
-  flex-direction: row;
+.container {
+  /* display: flex; */
+  display: grid;
+  /* flex-direction: row; */
   width: 600px;
   height: 400px;
+  margin: 60px auto;
   background-color: var(--White);
   border-radius: 10px;
   overflow: hidden;
   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  grid-template-columns: 300px 300px;
+  /* column-gap: 25px; */
 }
 
-.card__left {
-  width: 50%;
+.card-image {
+  width: 100%;
   height: 100%;
 }
 
-.card__left img {
+.card-image img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.card__right {
-  width: 50%;
-  height: 100%;
-  padding: 32px;
+.card-description {
   display: flex;
+  /* width: 50%;
+  height: 100%; */
+  padding: 32px;
   flex-direction: column;
-  justify-content: space-between;
+  /* justify-content: space-between; */
 }
 
 .category {
@@ -68,7 +72,7 @@ body {
   margin: 16px 0;
 }
 
-.description {
+.title-description {
   color: var(--Grey);
   font-size: 14px;
   line-height: 20px;
@@ -80,6 +84,7 @@ body {
   display: flex;
   align-items: center;
   margin: 15px;
+  margin-top: 30px;
   gap: 16px;
 }
 
@@ -97,6 +102,7 @@ body {
 
 /* button */
 .btn {
+  display: flex;
   background-color: var(--Green);
   color: var(--White);
   border: none;
@@ -104,7 +110,6 @@ body {
   padding: 12px 24px;
   font-weight: bold;
   cursor: pointer;
-  display: flex;
   justify-content: center;
   align-items: center;
   gap: 8px;
@@ -122,29 +127,33 @@ body {
     padding: 20px;
   }
 
-  .card {
+  .container {
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+
     flex-direction: column;
     width: 320px;
     height: auto;
   }
 
-  .card__left {
-    width: 100%;
+  .card-image {
+    /* width: 100%; */
     height: 280px;
     margin-bottom: 16px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    /* display: flex; */
+    /* justify-content: center;
+    align-items: center; */
   }
 
-  .card__left img {
-    width: 100%;
-    height: 100%;
+  .card-image img {
+    /* width: 100%; */
+    /* height: 100%; */
     border-radius: 5px;
   }
 
-  .card__right {
-    width: 100%;
+  .card-description {
+    /* width: 100%; */
     padding: 24px;
   }
   .title {
@@ -154,7 +163,7 @@ body {
     margin: 16px 0;
   }
 
-  .description {
+  .title-description {
     font-size: 15px;
     line-height: 20px;
     letter-spacing: 0.5px;
