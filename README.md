@@ -4,7 +4,7 @@ A modern, responsive product preview card built using semantic HTML and clean, m
 
 ## 📸 Preview
 
-![Product Preview Card](./images/image-product-desktop.jpg)
+![Product Preview Card](./images/desktop-preview.jpg)
 
 ## 🔗 Live Demo
 
